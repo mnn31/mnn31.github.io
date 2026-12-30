@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manan Gupta</title>
+<meta name="description" content="Manan Gupta: math, game-playing agents, and a blog.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23f5c518' stroke='%23222' stroke-width='8'/></svg>">
+<style>
+:root { color-scheme: dark; --bg:#17191c; --ink:#e6e6e3; --soft:#9da3aa; --link:#8ec1f7; --line:#3a3e43; }
+body { margin:0 auto; max-width:620px; padding:24px 20px 64px; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui, sans-serif; }
+h1 { font-size:30px; line-height:1.2; margin:0 0 12px; }
+h2 { font-size:19px; margin:40px 0 8px; }
+a { color:var(--link); text-underline-offset:3px; }
+ul { padding-left:20px; margin:0; }
+li { margin:8px 0; }
+.cap { font-size:15px; color:var(--soft); margin:0 0 32px; }
+#tris { margin-top:40px; }
+.soft, time { color:var(--soft); }
+canvas { display:block; width:100%; height:190px; border:1px solid var(--line); border-radius:6px; cursor:pointer; margin:0 0 8px; }
+button { font:inherit; font-size:14px; padding:2px 10px; margin-right:6px; }
+</style>
+</head>
+<body>
+
+<canvas id="wave" role="img" aria-label="Animation: a wave passes through two gaps in a wall and makes stripes. Tap to add a splash."></canvas>
+<p class="cap"><button id="wave-btn">pause</button> one quantum particle going thru both gaps at once. tap to make a splash 👆</p>
+
+<h1>🌺 alola, i'm manan</h1>
+<p>welcome to my corner of the internet 🏝️. grab a malasada 🍩 and look around.</p>
+
+<h2>quick intro</h2>
+<ul>
+<li>🎓 senior @ The Harker School in San Jose, CA</li>
+<li>🧮 i like SLOW math: old problems that sit around for decades</li>
+<li>🤖 i build bots that play games (and sometimes win)</li>
+<li>🪙 i also like computers that flip coins on purpose. it's called probabilistic computing, look it up, it's cool</li>
+<li>⚡ big pokémon person</li>
+</ul>
+
+<h2>link up</h2>
+<ul>
+<li>📄 <a href="resume.pdf" target="_blank" rel="noopener">resume</a> (the serious version of this page)</li>
+<li>✍️ <a href="https://kidlokse.substack.com">blog</a>, where i go by KidLokSe</li>
+<li>💻 <a href="https://github.com/mnn31">github</a> / <a href="https://www.kaggle.com/obirdy">kaggle</a> / <a href="https://www.linkedin.com/in/manangupta0">linkedin</a></li>
+</ul>
+
+<h2>recent happenings</h2>
+<ul>
+<li><time>2026-12:</time> set new bounds on 14 constants in <a href="https://teorth.github.io/optimizationproblems/progress.html">Terence Tao's table</a> 📐. ppl keep beating them, which is half the fun. (code's public, no peer review yet)</li>
+<li><time>2026-12:</time> what's the shortest loop thru a ton of random dots in 3D? the best upper limit was stuck since 1959. <a href="https://github.com/mnn31/random-euclidean-constants-3d">i cut it by 18%</a> ✂️</li>
+<li><time>2026-12:</time> <a href="https://neurips.cc/virtual/2026/loc/atlanta/160267">my poster</a> on making a stock market simulator ~90x faster got into Agenthon @ NeurIPS 📈</li>
+<li><time>2026-11:</time> wrote abt <a href="https://kidlokse.substack.com/p/i-built-asi-artificial-seeing-intelligence">3 months of teaching AI to do physics</a> 🎱</li>
+<li><time>2026-09:</time> IEEE Conference on Games: 1st in <a href="https://github.com/mnn31/codenames-obirdy">Codenames</a> (single-team track) 🥇, 2nd in <a href="https://github.com/mnn31/planet-wars-agent">Planet Wars</a> 🥈 and Tales of Tribute 🥈</li>
+</ul>
+
+<h2>stuff i've worked on</h2>
+<ul>
+<li>🧩 <a href="https://github.com/google-deepmind/formal-conjectures/pulls?q=is:merged+author:mnn31">Formal Conjectures</a>: Erdős problems written in Lean, so a computer can check the proof if someone finds one</li>
+<li>📦 <a href="https://miplib.zib.de/involved_people.html">MIPLIB</a>: 9 record solutions to scheduling, routing &amp; packing problems</li>
+<li>🔇 <a href="https://github.com/unitaryfoundation/mitiq/pull/3044">Mitiq</a>: canceling out some of the noise in quantum computers</li>
+<li>⚔️ <a href="https://github.com/mnn31/q-battle">Quantumons</a>: a battle game where a quantum circuit decides if ur attack lands</li>
+<li>✅ <a href="https://github.com/mnn31/atcs-autograder">autograder</a> for my school's compilers class (sorry everyone)</li>
+</ul>
+
+<h2>papers</h2>
+<ul>
+<li><a href="https://github.com/mnn31/agenthon-2026-paper">Bit-Exact on Every Public Scenario and About 90x Faster</a> <span class="soft">(Agenthon, NeurIPS 2026)</span></li>
+<li><a href="https://www.researchsquare.com/article/rs-9974094/v1">Generic or Quantum-Specific? Why the Control Matters</a> <span class="soft">(preprint, under review)</span></li>
+<li><a href="https://github.com/mnn31/planet-wars-agent/blob/main/docs/paper/planning_by_pricing.pdf">Planning by Pricing</a> <span class="soft">(how the Planet Wars bot works)</span></li>
+</ul>
+
+<h2>from the blog</h2>
+<ul>
+<li><a href="https://kidlokse.substack.com/p/i-went-to-pokemon-worlds">I went to Pokémon Worlds!</a></li>
+<li><a href="https://kidlokse.substack.com/p/my-own-reinforcement-learning-as">My Own 'Reinforcement Learning' as a (Digital) Gladiator</a></li>
+<li><a href="https://kidlokse.substack.com/p/we-the-warmakers">We, the Warmakers</a></li>
+</ul>
+
+<p>ok that's it. sayonara 👋</p>
+
+<canvas id="tris" role="img" aria-label="Animation: drifting dots joined into colorful triangles. Tap to add a dot."></canvas>
+<p class="cap"><button id="tris-btn">pause</button> how many ways can u connect dots into triangles? <a href="https://github.com/mnn31/triangulations-upper-bound">i beat the 2009 limit</a>. tap to add a dot 🔺</p>
+
+<script>
+const Y='#f5c518', INK='#e6e6e3', BG='#17191c';
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// runs one canvas: make(w,h) returns {step(dt), draw(ctx), tap(x,y)}. stops when paused or scrolled away
+function run(id, make) {
+  const c=document.getElementById(id), btn=document.getElementById(id+'-btn'), ctx=c.getContext('2d'); let g, w, h, last=0, on=!calm, seen=true;
+  const size=()=>{ const r=devicePixelRatio||1; w=c.clientWidth; h=c.clientHeight; c.width=w*r; c.height=h*r; ctx.setTransform(r,0,0,r,0,0); g=make(w,h); if(calm) for(let i=0;i<80;i++) g.step(.03); };
+  const paint=()=>{ ctx.clearRect(0,0,w,h); g.draw(ctx); };
+  const label=()=>btn.textContent=on?'pause':'play';
+  size(); paint(); label();
+  addEventListener('resize',()=>{ if(c.clientWidth!==w){ size(); paint(); } });
+  c.onclick=e=>{ g.tap(e.offsetX,e.offsetY); paint(); };
+  btn.onclick=()=>{ on=!on; label(); };
+  new IntersectionObserver(e=>seen=e[e.length-1].isIntersecting).observe(c);
+  requestAnimationFrame(function f(t){ if(on&&seen){ g.step(Math.min(.05,(t-last)/1000)); paint(); } last=t; requestAnimationFrame(f); });
+}
+
+// a real (small) simulation of the Schrodinger equation, color = phase, brightness = how likely the particle is there
+run('wave',(w,h)=>{
+  const s=4, n=Math.round(w/s), m=Math.round(h/s), N=n*m, wx=Math.round(n*.36), sx=n-7, dt=.2;
+  const wall=new Uint8Array(N), damp=new Float32Array(N).fill(1); let R,I,hits,t;
+  const gap=j=>Math.abs(Math.abs(j-(m-1)/2)-6.5)<2.2;
+  for(let j=0;j<m;j++) for(let i=0;i<n;i++){ if((i===wx||i===wx+1)&&!gap(j)) wall[j*n+i]=1;
+    const e=Math.min(i,j,n-1-i,m-1-j); if(e<7) damp[j*n+i]=1-.05*((7-e)/7)**2; }
+  const puff=(x,y,a,b,k,amp)=>{ for(let j=1;j<m-1;j++) for(let i=1;i<n-1;i++){ const q=j*n+i; if(wall[q]) continue; const g=amp*Math.exp(-((i-x)**2)/(2*a*a)-((j-y)**2)/(2*b*b)); if(g<1e-4) continue; R[q]+=g*Math.cos(k*(i-x)); I[q]+=g*Math.sin(k*(i-x)); } };
+  const fire=()=>{ t=0; R=new Float32Array(N); I=new Float32Array(N); puff(wx*.42,(m-1)/2,Math.min(6,wx*.17),9,1.05,1); };
+  hits=[]; fire();
+  const half=(A,C,g)=>{ for(let j=1;j<m-1;j++) for(let i=1,q=j*n+1;i<n-1;i++,q++) if(!wall[q]) A[q]=(A[q]+g*dt*(-.5)*(C[q-1]+C[q+1]+C[q-n]+C[q+n]-4*C[q]))*damp[q]; };
+  const off=document.createElement('canvas'); off.width=n; off.height=m; const o=off.getContext('2d'), im=o.createImageData(n,m); let debt=0;
+  return { step(d){ debt+=d*170; while(debt>1){ debt--; t+=dt; half(R,I,1); half(I,R,-1);
+        for(let j=2;j<m-2;j++){ const q=j*n+sx; if(Math.random()<(R[q]*R[q]+I[q]*I[q])*.11) hits.push([sx*s+rnd(-5,14),(j+Math.random())*s]); } }
+      if(hits.length>420) hits.splice(0,hits.length-420); if(t>(n*1.35+40)) fire(); },
+    draw(c){ for(let q=0;q<N;q++){ const a=Math.min(1,Math.hypot(R[q],I[q])*(q%n>wx?3.1:1.25)), f=Math.atan2(I[q],R[q]), k=q*4;
+        im.data[k]=23+a*(110+100*Math.cos(f)); im.data[k+1]=25+a*(125+70*Math.cos(f-.7)); im.data[k+2]=28+a*(170-90*Math.cos(f)); im.data[k+3]=255; }
+      o.putImageData(im,0,0); c.imageSmoothingEnabled=true; c.drawImage(off,0,0,w,h);
+      c.fillStyle='#aab0b7'; for(let j=0;j<m;j++) if(!gap(j)) c.fillRect(wx*s,j*h/m,s*2,h/m+.5);
+      c.fillStyle=Y; for(const [x,y] of hits) c.fillRect(x,y,2,2); },
+    tap(x,y){ puff(x/s,y/s,1.6,1.6,0,1.6); } };
+});
+
+run('tris',(w,h)=>{
+  let Q=[]; const mk=(x,y)=>{ const a=rnd(0,7); return {x,y,u:Math.cos(a)*rnd(6,16),v:Math.sin(a)*rnd(6,16)}; };
+  const fixed=[0,.25,.5,.75,1].flatMap(t=>[{x:t*w,y:-2},{x:t*w+.7,y:h+2}]).concat([{x:-2,y:h*.52},{x:w+2,y:h*.47}]).map((p,i)=>({...p,x:p.x+i*.013,u:0,v:0,f:1}));
+  for(let i=0;i<26;i++) Q.push(mk(rnd(10,w-10),rnd(10,h-10)));
+  const circ=(a,b,c)=>{ const d=2*(a.x*(b.y-c.y)+b.x*(c.y-a.y)+c.x*(a.y-b.y))||1e-9, A=a.x*a.x+a.y*a.y, E=b.x*b.x+b.y*b.y, K=c.x*c.x+c.y*c.y;
+    const x=(A*(b.y-c.y)+E*(c.y-a.y)+K*(a.y-b.y))/d, y=(A*(c.x-b.x)+E*(a.x-c.x)+K*(b.x-a.x))/d; return {p:[a,b,c],x,y,r:(a.x-x)**2+(a.y-y)**2}; };
+  const mesh=pts=>{ const S=[{x:-9e3,y:-9e3},{x:9e3,y:-9e3},{x:0,y:18e3}]; let T=[circ(...S)];
+    for(const p of pts){ const bad=T.filter(t=>(t.x-p.x)**2+(t.y-p.y)**2<t.r), E=[]; for(const t of bad) for(let i=0;i<3;i++){ const a=t.p[i],b=t.p[(i+1)%3], k=E.findIndex(e=>e[0]===b&&e[1]===a||e[0]===a&&e[1]===b); k<0?E.push([a,b]):E.splice(k,1); }
+      T=T.filter(t=>!bad.includes(t)); for(const [a,b] of E) T.push(circ(a,b,p)); } return T.filter(t=>!t.p.some(p=>S.includes(p))); };
+  return { step(dt){ for(const p of Q){ p.x+=p.u*dt; p.y+=p.v*dt; if(p.x<6||p.x>w-6){ p.u=Math.abs(p.u)*(p.x<6?1:-1); } if(p.y<6||p.y>h-6){ p.v=Math.abs(p.v)*(p.y<6?1:-1); } } },
+    draw(c){ for(const t of mesh([...fixed,...Q])){ const cx=(t.p[0].x+t.p[1].x+t.p[2].x)/3/w, cy=(t.p[0].y+t.p[1].y+t.p[2].y)/3/h; c.beginPath(); t.p.forEach(p=>c.lineTo(p.x,p.y)); c.closePath(); c.fillStyle=`hsl(${205-160*cx} ${55+20*cx}% ${28+24*cy}%)`; c.fill(); c.strokeStyle=BG; c.lineWidth=1.2; c.stroke(); }
+      for(const p of Q){ c.beginPath(); c.arc(p.x,p.y,3,0,7); c.fillStyle=INK; c.fill(); } },
+    tap(x,y){ Q.push(mk(x,y)); if(Q.length>60) Q.shift(); } };
+});
+</script>
+</body>
+</html>
