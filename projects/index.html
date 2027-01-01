@@ -21,17 +21,18 @@
 </nav>
 </header>
 
-<h1>🛠️ stuff i've worked on</h1>
-<ul>
-<li>🧩 <a href="https://github.com/google-deepmind/formal-conjectures/pulls?q=is:merged+author:mnn31">Formal Conjectures</a>: Erdős problems written in Lean, so a computer can check the proof if someone finds one</li>
-<li>📦 <a href="https://miplib.zib.de/involved_people.html">MIPLIB</a>: 9 record solutions to scheduling, routing &amp; packing problems</li>
-<li>🔇 <a href="https://github.com/unitaryfoundation/mitiq/pull/3044">Mitiq</a>: canceling out some of the noise in quantum computers</li>
-<li>⚔️ <a href="https://github.com/mnn31/q-battle">Quantumons</a>: a battle game where a quantum circuit decides if your attack lands</li>
-<li>✅ <a href="https://github.com/mnn31/atcs-autograder">autograder</a> for my school's compilers class (sorry everyone)</li>
+<h1>Projects</h1>
+<ul class="cites">
+<li><b>qfsim</b>. A stock market simulator rewritten in about 5,000 lines of Rust. It runs about 90x faster than the original and matches it byte for byte on all 95 public test scenarios. [<a href="/research/">paper</a>]</li>
+<li><b>metang</b>. A Kotlin bot for Planet Wars, a real-time strategy game. It plans ahead by simulating the game, with no neural network, and won 89% of its games in the IEEE final. [<a href="https://github.com/mnn31/planet-wars-agent">code</a>]</li>
+<li><b>HarkerDev</b>. I help lead the student team behind my school's schedule, student council, and parking apps, which 700+ people use every school day. [<a href="https://dev.harker.org/">site</a>]</li>
+<li><b>Compilers autograder</b>. A Python tool that grades all seven labs in my school's compilers class, from the scanner to MIPS code. Sorry, everyone. [<a href="https://github.com/mnn31/atcs-autograder">code</a>]</li>
+<li><b>Mitiq</b>, Unitary Foundation. Added debiasing, a way to cancel out some of the noise in quantum computers. [<a href="https://github.com/unitaryfoundation/mitiq/pull/3044">code</a>]</li>
+<li><b>Quantumons</b>. A turn-based battle game where a real quantum circuit decides if your attack lands. [<a href="https://github.com/mnn31/q-battle">code</a>]</li>
 </ul>
 
 <canvas id="tris" role="img" aria-label="Animation: drifting dots joined into colorful triangles. Tap to add a dot."></canvas>
-<p class="cap"><button id="tris-btn" aria-label="pause"></button> how many ways can u connect dots into triangles? <a href="https://github.com/mnn31/triangulations-upper-bound">i beat the 2009 limit</a>. tap to add a dot 🔺</p>
+<p class="cap"><button id="tris-btn" aria-label="pause"></button> how many ways can you connect dots into triangles? <a href="https://github.com/mnn31/triangulations-upper-bound">i beat the 2009 limit</a>. tap to add a dot 🔺</p>
 
 <script src="/anim.js?v=2"></script>
 <script src="/tris.js"></script>
