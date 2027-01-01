@@ -10,6 +10,7 @@ header a { text-decoration:none; }
 header a:hover, header a[aria-current] { text-decoration:underline; }
 .cites { list-style:none; padding:0; }
 .cites li { margin:0 0 16px; }
+.cites ul { margin-top:6px; } .cites ul li { margin:0 0 6px; }
 .hash { color:var(--soft); opacity:.55; font-weight:400; text-decoration:none; }
 sup { line-height:0; font-size:12px; margin-left:3px; }
 .fn { text-decoration:none; }
