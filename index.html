@@ -6,7 +6,7 @@
 <title>manan's cabana</title>
 <meta name="description" content="Manan Gupta: math, game-playing agents, and a blog.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛖</text></svg>">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=2">
 <script>
 const old={'#research':'research','#papers':'research','#projects':'projects','#awards':'awards','#blog':'blog'}[location.hash];
 if(old) location.replace('/'+old+'/');
@@ -25,8 +25,9 @@ if(old) location.replace('/'+old+'/');
 </nav>
 </header>
 
-<canvas id="wave" role="img" aria-label="Animation: a wave passes through two gaps in a wall and makes stripes. Tap to add a splash."></canvas>
-<p class="cap"><button id="wave-btn">pause</button> one quantum particle going thru both gaps at once. tap to make a splash 👆</p>
+<canvas id="qubits" role="img" aria-label="Animation: a grid of simulated qubits settles into a hidden picture. Swipe to scramble them."></canvas>
+<p class="ctl"><button id="qubits-btn" aria-label="pause"></button><label>hot <input type="range" id="qubits-slide" min="0" max="100" value="0" aria-label="temperature, from hot to cold"> cold</label></p>
+<p class="cap">a pretend quantum computer. swipe to scramble it 👆</p>
 
 <h1>🌺 aloha, i'm manan</h1>
 <p>welcome to my corner of the internet 🏝️. grab a donut 🍩 and look around.</p>
@@ -57,8 +58,8 @@ if(old) location.replace('/'+old+'/');
 <li><time>2026-09:</time> IEEE Conference on Games: 1st in <a href="https://github.com/mnn31/codenames-obirdy">Codenames</a> (single-team track) 🥇, 2nd in <a href="https://github.com/mnn31/planet-wars-agent">Planet Wars</a> 🥈 and Tales of Tribute 🥈</li>
 </ul>
 
-<script src="/anim.js"></script>
-<script src="/wave.js"></script>
+<script src="/anim.js?v=2"></script>
+<script src="/qubits.js"></script>
 
 </body>
 </html>
